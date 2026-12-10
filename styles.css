@@ -1,0 +1,129 @@
+:root { --fondo: #f3f0eb; --celeste: #01b5eb; --azul-oscuro: #02608b; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: #111; font-family: Alexandria, Arial, sans-serif; }
+h1, h2, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+img { display: block; }
+:focus-visible { outline: 3px solid #222; outline-offset: 4px; }
+h1:focus { outline: none; }
+[hidden] { display: none !important; }
+.pantalla { width: 100%; max-width: 390px; min-height: 100svh; margin-inline: auto; text-align: center; }
+.boton { display: inline-flex; align-items: center; justify-content: center; background: var(--celeste); color: var(--fondo); border-radius: 999px; }
+.inicio { padding: 72px 16px 36px; }
+.inicio h1 { margin-top: 66px; font-size: 36px; font-weight: 800; line-height: 44px; color: var(--celeste); }
+.bajada { max-width: 257px; margin: 10px auto 0; color: var(--celeste); font-size: 20px; font-weight: 300; line-height: 24px; }
+.intro { max-width: 234px; margin: 55px auto 0; min-height: 141px; font-size: 20px; font-weight: 300; line-height: 24px; }
+.intro strong { font-weight: 700; }
+.empezar { display: inline-block; min-width: 214px; margin-top: 50px; padding: 6px 20px 5px; font-size: 24px; font-weight: 800; line-height: 29px; }
+.selector, .ficha { display: flex; flex-direction: column; }
+.selector { padding-top: 70px; }
+.selector h1 { margin: 62px 12px 23px; font-size: 24px; line-height: 29px; font-weight: 400; }
+.selector details { width: min(285px, calc(100% - 32px)); margin: 0 auto 24px; text-align: left; }
+.selector summary, .selector li a { display: flex; align-items: center; min-height: 37px; border-radius: 999px; padding: 7px 18px 7px 27px; color: var(--fondo); }
+.selector summary { list-style: none; cursor: pointer; justify-content: space-between; gap: 8px; background: var(--celeste); }
+.selector summary::-webkit-details-marker { display: none; }
+.selector summary img { width: 22px; height: auto; }
+.selector details[open] summary img { transform: rotate(180deg); }
+.selector ul { display: grid; gap: 9px; margin-top: 7px; }
+.selector li a { background: var(--azul-oscuro); }
+footer { position: sticky; bottom: 0; margin-top: auto; display: grid; place-items: center; min-height: 72px; background: var(--celeste); padding-bottom: env(safe-area-inset-bottom, 0px); }
+footer a { padding: 8px; }
+footer a:focus-visible { outline-color: var(--fondo); }
+.ficha header { min-height: 276px; background: var(--celeste); color: var(--fondo); padding: 50px 12px 10px; }
+.marca { height: 125px; display: grid; place-items: center; }
+.marca img { max-width: 100%; object-fit: contain; }
+[data-compania="rivadavia"] .marca img { mix-blend-mode: screen; }
+.ficha h1 { font-size: 23px; font-weight: 800; margin-top: 19px; line-height: 28px; }
+.ficha header p { margin-top: 8px; font-size: 15px; line-height: 18px; }
+[data-compania="allianz"] header { min-height: 258px; }
+[data-compania="federacion-patronal"] header { min-height: 287px; }
+.contenido { padding: 23px 16px 28px; }
+.accesos { display: grid; gap: 21px; justify-items: center; }
+.app { width: min(268px, 100%); min-height: 75px; gap: 10px; padding: 4px 12px; font-weight: 800; }
+.app span { width: 132px; text-align: center; }
+[data-compania="federacion-patronal"] .app { max-width: 245px; }
+[data-compania="federacion-patronal"] .contenido { padding-top: 33px; }
+.emergencias { max-width: 298px; border-top: 1px solid var(--celeste); margin: 38px auto 0; padding-top: 30px; }
+.emergencias h2 { display: flex; align-items: center; justify-content: center; gap: 7px; font-size: clamp(18px, 6vw, 23px); font-weight: 400; color: var(--celeste); margin-bottom: 9px; }
+.emergencias ul { display: grid; gap: 9px; }
+.zona { display: block; font-weight: 200; margin-bottom: 4px; }
+.telefono { min-height: 45px; padding: 6px 16px; gap: 10px; background: var(--azul-oscuro); }
+
+/* Updated mobile layout from the revised Figma screens. */
+.inicio {
+  background-color: var(--celeste);
+  color: var(--fondo);
+}
+.inicio h1 { margin-top: 35px; color: inherit; }
+.inicio .bajada { margin-top: -2px; color: inherit; }
+.inicio .intro { margin-top: 46px; min-height: 141px; }
+.inicio .empezar {
+  margin-top: 35px;
+  background: transparent url("assets/9c107bd248228b61.svg") center / 100% 100% no-repeat;
+  color: var(--celeste);
+}
+.canal, .tiendas { display: grid; justify-items: center; gap: 15px; width: 100%; }
+.canal .app { max-width: 245px; }
+.canal + .tiendas { border-top: 1px solid var(--celeste); padding-top: 23px; width: min(298px, 100%); }
+[data-compania="sancor"] header, [data-compania="rus"] header { min-height: 287px; }
+[data-compania="mercantil-andina"] header { min-height: 285px; }
+[data-compania="rivadavia"] header { min-height: 280px; }
+[data-compania="allianz"] header { min-height: 249px; }
+
+.pantalla { position: relative; isolation: isolate; overflow: clip; }
+.inicio, .selector { padding-top: 103px; min-height: max(844px, 100svh); }
+.redpas-logo { position: relative; width: 250px; height: 61px; margin-inline: auto; }
+.redpas-logo > img { position: absolute; top: 2px; left: 0; }
+.redpas-logo span { display: block; position: relative; width: 250px; height: 61px; overflow: hidden; }
+.redpas-logo span img { position: absolute; width: 260.075px; height: 256.33px; left: -5.025px; top: -172.62px; }
+.trama { position: absolute; z-index: -1; inset: 0; pointer-events: none; }
+.trama::before, .trama::after { content: ""; position: absolute; background-repeat: no-repeat; }
+.trama::before {
+  top: 593.5px; left: -129px; width: 554px; height: 291px;
+  background-image: url("assets/7f87a08d8ab96ac9.png");
+  background-size: 554px 291px; transform: rotate(19.87deg);
+}
+.trama::after {
+  top: 461.5px; left: 193.7px; width: 397px; height: 291px;
+  background-image: url("assets/7ba3adc4ecf9dc0c.png");
+  background-size: 397px 291px; transform: scaleY(-1) rotate(101.17deg);
+}
+.inicio h1 { margin-top: 67px; }
+.inicio .empezar { color: var(--azul-oscuro); }
+.selector h1 { margin-top: 53px; }
+.selector summary { background: var(--azul-oscuro); color: #f3f0ebaa; }
+.selector li a { background: #02608b80; }
+.ficha::before {
+  content: ""; position: absolute; z-index: -1; left: 0; bottom: 0;
+  width: 554px; height: 291px; background: url("assets/7f87a08d8ab96ac9.png") left bottom / 554px 291px;
+  filter: blur(2.5px); opacity: .7; pointer-events: none;
+}
+.canal .app { background: #00756599; }
+.tiendas { gap: 21px; }
+.emergencias { color: var(--azul-oscuro); border-color: var(--azul-oscuro); }
+.emergencias h2 { color: inherit; }
+.icono { flex: none; background: var(--azul-oscuro); mask: var(--mascara) center / contain no-repeat; }
+.grua { width: 65px; height: 37px; --mascara: url("assets/bd7b397538494356.png"); }
+.hogar { width: 33px; height: 31px; --mascara: url("assets/fd6b9a46392ae26f.png"); }
+[data-compania="sancor"] .marca { overflow: visible; }
+[data-compania="sancor"] .marca img { transform: translateY(-9px); }
+
+.ficha { --inicio-contenido: 23px; --alto-cabecera: 276px; --logo-y: 57px; }
+.ficha header { position: relative; min-height: var(--alto-cabecera); padding: 194px 12px 10px; }
+.ficha .marca { position: absolute; inset: var(--logo-y) 12px auto; height: auto; }
+.ficha h1 { margin-top: 0; }
+.ficha .contenido { padding-top: var(--inicio-contenido); }
+.ficha[data-compania="federacion-patronal"] { --alto-cabecera: 287px; --inicio-contenido: 33px; --logo-y: 84px; }
+.ficha[data-compania="sancor"] { --alto-cabecera: 287px; --inicio-contenido: 26px; --logo-y: 41px; }
+.ficha[data-compania="rus"] { --alto-cabecera: 286px; --inicio-contenido: 27px; --logo-y: 91px; }
+.ficha[data-compania="allianz"] { --alto-cabecera: 249px; --inicio-contenido: 34px; --logo-y: 99px; }
+.ficha[data-compania="mercantil-andina"] { --alto-cabecera: 285px; --inicio-contenido: 35px; --logo-y: 81px; }
+.ficha[data-compania="rivadavia"] { --alto-cabecera: 280px; }
+.ficha[data-compania="atm"] { --inicio-contenido: 23px; }
+[data-compania="sancor"] .marca img { transform: none; }
+[data-compania="rus"] .accesos, [data-compania="rivadavia"] .accesos { gap: 18px; }
+[data-compania="sancor"] .accesos, [data-compania="allianz"] .accesos { gap: 36px; }
+[data-compania="mercantil-andina"] .accesos { gap: 31px; }
+.ficha .emergencias { margin-top: 25px; padding-top: 30px; }
+[data-compania="federacion-patronal"] .emergencias { margin-top: 38px; }

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#01b5eb">
+  <title>RedPas | Encontrá tu compañía</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section id="inicio" class="pantalla inicio" aria-labelledby="saludo">
+      <div class="redpas-logo"><img src="assets/a7fed784d0bd9edf.svg" width="58" height="52" alt=""><span><img src="assets/1750c16bdd1d275e.png" alt="RedPas, Red de Productores y Organizadores de Seguros"></span></div><div class="trama" aria-hidden="true"></div>
+      <h1 id="saludo" tabindex="-1">Hola!</h1>
+      <p class="bajada">¡Tené tus certificados siempre con vos!</p>
+      <p class="intro">Accedé fácilmente a la <strong>aplicación de tu compañía de seguros</strong> y solicitá tus certificados cuando los necesites.</p>
+      <a class="boton empezar" href="#companias">Encontrá tu<br>compañía</a>
+    </section>
+    <section id="companias" class="pantalla selector" aria-labelledby="titulo-companias" hidden>
+      <div class="redpas-logo"><img src="assets/a7fed784d0bd9edf.svg" width="58" height="52" alt=""><span><img src="assets/1750c16bdd1d275e.png" alt="RedPas, Red de Productores y Organizadores de Seguros"></span></div><div class="trama" aria-hidden="true"></div>
+      <h1 id="titulo-companias" tabindex="-1">Estoy asegurado en</h1>
+      <details>
+        <summary>Selecciona la compañía<img src="assets/bfb5cb4337085f3a.svg" alt=""></summary>
+        <ul>
+          <li><a href="#allianz">Allianz</a></li>
+          <li><a href="#atm">ATM</a></li>
+          <li><a href="#federacion-patronal">Federación Patronal</a></li>
+          <li><a href="#mercantil-andina">Mercantil Andina</a></li>
+          <li><a href="#rus">Rio Uruguay</a></li>
+          <li><a href="#rivadavia">Rivadavia</a></li>
+          <li><a href="#sancor">Sancor</a></li>
+        </ul>
+      </details>
+      <footer><a href="#inicio" aria-label="Volver al inicio"><img src="assets/04d4e29e87072c43.png" width="45" height="46" alt=""></a></footer>
+    </section>
+    <section id="ficha" class="pantalla ficha" aria-labelledby="titulo-ficha" hidden></section>
+  </main>
+</body>
+</html>
